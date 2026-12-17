@@ -1,0 +1,10 @@
+{
+    "editor.wordWrap": "on",
+    "cSpell.words": [
+        "alok",
+        "kumar",
+        "Prajapati",
+        "vedica"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}
